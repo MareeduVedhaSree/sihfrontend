@@ -1,0 +1,282 @@
+/* .dashboard {
+  padding: 20px;
+  font-family: "Segoe UI", sans-serif;
+  background: #fafafa;
+}
+
+.hero {
+  background: linear-gradient(90deg, #3b7d3c, #d46b2b);
+  padding: 30px;
+  border-radius: 16px;
+  color: white;
+  margin-bottom: 20px;
+}
+
+.hero h1 {
+  margin: 0 0 10px;
+}
+
+.hero-buttons {
+  margin-top: 15px;
+}
+
+.btn-primary,
+.btn-secondary,
+.btn-danger {
+  padding: 10px 16px;
+  margin-right: 10px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.btn-primary {
+  background: #ff5722;
+  color: white;
+}
+.btn-secondary {
+  background: #4caf50;
+  color: white;
+}
+.btn-danger {
+  background: #d32f2f;
+  color: white;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+  margin: 20px 0;
+}
+
+.stat-card {
+  padding: 20px;
+  border-radius: 12px;
+  color: white;
+  position: relative;
+}
+
+.stat-card span {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  font-size: 12px;
+}
+
+.stat-card.high {
+  background: #e53935;
+}
+.stat-card.green {
+  background: #43a047;
+}
+.stat-card.blue {
+  background: #1e88e5;
+}
+.stat-card.purple {
+  background: #8e24aa;
+}
+
+.content-grid {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 20px;
+}
+
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+  flex: 1;
+}
+
+.fire-map .map-placeholder {
+  height: 200px;
+  background: #dfe6e9;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.alerts {
+  margin-top: 20px;
+}
+
+.alert {
+  padding: 12px;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  color: white;
+}
+
+.alert.red {
+  background: #e53935;
+}
+.alert.orange {
+  background: #fb8c00;
+}
+.alert.blue {
+  background: #1e88e5;
+}
+
+.quick-actions button {
+  display: block;
+  width: 100%;
+  margin: 8px 0;
+}
+.dashboard {
+  padding: 20px;
+  background: #f9f9f9;
+  min-height: 100vh;
+}
+
+.card {
+  background: white;
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+} */
+.dashboard {
+  padding: 20px;
+  font-family: "Segoe UI", sans-serif;
+  background: #f9f9f9;
+  min-height: 100vh;
+}
+
+/* Hero Section */
+.hero {
+  background: linear-gradient(90deg, #3b7d3c, #d46b2b);
+  padding: 30px;
+  border-radius: 16px;
+  color: white;
+  margin-bottom: 20px;
+}
+
+.hero h1 {
+  margin: 0 0 10px;
+}
+
+.hero-buttons {
+  margin-top: 15px;
+}
+
+.btn-primary,
+.btn-secondary,
+.btn-danger {
+  padding: 10px 16px;
+  margin-right: 10px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.btn-primary {
+  background: #4caf50;
+  color: white;
+}
+.btn-secondary {
+  background: #1976d2;
+  color: white;
+}
+.btn-danger {
+  background: #d32f2f;
+  color: white;
+}
+
+/* Two Column Grid */
+.main-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 20px;
+}
+
+/* Stats Cards */
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+  margin: 20px 0;
+}
+
+.stat-card {
+  padding: 20px;
+  border-radius: 12px;
+  color: white;
+  position: relative;
+}
+
+.stat-card span {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  font-size: 12px;
+}
+
+.stat-card.high { background: #e53935; }
+.stat-card.green { background: #43a047; }
+.stat-card.blue { background: #1e88e5; }
+.stat-card.purple { background: #8e24aa; }
+
+/* Content Grid */
+.content-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 20px;
+}
+
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+}
+
+.fire-map .map-placeholder {
+  height: 200px;
+  background: #dfe6e9;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* System Status */
+.system-status ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.system-status li {
+  margin: 8px 0;
+  font-size: 14px;
+}
+
+.online { color: green; font-weight: bold; }
+.active { color: #1976d2; font-weight: bold; }
+.updating { color: orange; font-weight: bold; }
+
+/* Alerts */
+.alert {
+  padding: 12px;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  color:black;
+  font-size: 10;
+}
+
+.alert.red { background: #e53935; }
+.alert.orange { background: #f5d6af; }
+.alert.blue { background: #1e88e5; }
+
+/* Quick Actions */
+.quick-actions button {
+  display: block;
+  width: 100%;
+  margin: 8px 0;
+}
